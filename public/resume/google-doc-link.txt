@@ -1,0 +1,8 @@
+Replace this file with your public Google Doc view-only link.
+
+Recommended setup:
+1. Upload or create your resume in Google Docs.
+2. Click Share.
+3. Set General access to Anyone with the link - Viewer.
+4. Copy the link.
+5. Add the link to src/data/resume.ts or add a button in src/main.tsx.
