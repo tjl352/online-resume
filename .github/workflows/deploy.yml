@@ -33,8 +33,8 @@ jobs:
       - name: Build
         run: npm run build
         env:
-          # Change this to /YOUR_REPO_NAME/ if you rename the repo.
-          VITE_BASE: /online-resume-github-pages/
+          # Must match the GitHub repo name for project pages: /REPO_NAME/
+          VITE_BASE: /online-resume/
 
       - name: Setup Pages
         uses: actions/configure-pages@v5

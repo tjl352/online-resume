@@ -8,7 +8,7 @@ export const resume = {
   links: {
     github: 'https://github.com/YOUR_USERNAME',
     linkedin: 'https://www.linkedin.com/in/YOUR_PROFILE',
-    portfolio: 'https://YOUR_USERNAME.github.io/online-resume-github-pages/',
+    portfolio: 'https://tjl352.github.io/online-resume/',
   },
   summary:
     'Senior engineer with 10+ years across full-stack development, SDET automation, API testing, CI/CD, and quality engineering. Focused on React, Spring Boot, PostgreSQL, Playwright, and practical AI-assisted engineering workflows.',
