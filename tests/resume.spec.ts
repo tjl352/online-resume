@@ -3,7 +3,7 @@ import { expect, test } from '@playwright/test';
 test('homepage renders core resume sections', async ({ page }) => {
   await page.goto('/');
   await expect(page.getByRole('heading', { name: 'Thomas Lee' })).toBeVisible();
-  await expect(page.getByText('Senior Full-Stack Developer & SDET')).toBeVisible();
+  await expect(page.getByRole('heading', { level: 2, name: 'Senior Full-Stack Developer & SDET' })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'Core Skills' })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'Featured Projects' })).toBeVisible();
 });
